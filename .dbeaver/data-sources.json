@@ -1,0 +1,62 @@
+{
+	"folders": {},
+	"connections": {
+		"postgres-jdbc-1978913ae2a-6bbb47990dfdc603": {
+			"provider": "postgresql",
+			"driver": "postgres-jdbc",
+			"name": "defaultdb",
+			"save-password": true,
+			"configuration": {
+				"host": "pg-1035dd37-cyrusproject.g.aivencloud.com",
+				"port": "15757",
+				"database": "defaultdb",
+				"url": "jdbc:postgresql://pg-1035dd37-cyrusproject.g.aivencloud.com:15757/defaultdb",
+				"configurationType": "MANUAL",
+				"home": "postgresql-x64-17",
+				"type": "dev",
+				"closeIdleConnection": true,
+				"provider-properties": {
+					"@dbeaver-show-non-default-db@": "false",
+					"@dbeaver-chosen-role@": ""
+				},
+				"auth-model": "native"
+			}
+		},
+		"postgres-jdbc-198221024e6-610446b32aaca065": {
+			"provider": "postgresql",
+			"driver": "postgres-jdbc",
+			"name": "lux",
+			"save-password": true,
+			"configuration": {
+				"host": "localhost",
+				"port": "5432",
+				"database": "lux",
+				"url": "jdbc:postgresql://localhost:5432/lux",
+				"configurationType": "MANUAL",
+				"home": "postgresql-x64-17",
+				"type": "dev",
+				"closeIdleConnection": true,
+				"provider-properties": {
+					"@dbeaver-show-non-default-db@": "false"
+				},
+				"auth-model": "native"
+			}
+		}
+	},
+	"connection-types": {
+		"dev": {
+			"name": "Development",
+			"color": "255,255,255",
+			"description": "Regular development database",
+			"auto-commit": true,
+			"confirm-execute": false,
+			"confirm-data-change": false,
+			"smart-commit": false,
+			"smart-commit-recover": true,
+			"auto-close-transactions": true,
+			"close-transactions-period": 1800,
+			"auto-close-connections": true,
+			"close-connections-period": 14400
+		}
+	}
+}
