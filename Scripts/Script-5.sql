@@ -300,7 +300,7 @@ where order_id>(select count(quantity) from orders group by customer_id)
 
 -- correct
 select order_id, quantity from orders
-where quantity>(select count(*) from orders where customer_id = 2);
+where quantity>(select count(*) from orders where customer_id = 2); 
 
 --co-rellated sub query depends on the outer querry for its values
 --list customers who have placed more than one order

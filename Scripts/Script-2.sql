@@ -113,6 +113,7 @@ select * from customers where first_name like '%J%';
 
 select * from books where price < 2000 and author = 'Susan Njeri';
 
+--droping tables
 drop table customers CASCADE;
 
 
